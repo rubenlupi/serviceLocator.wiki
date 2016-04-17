@@ -1,1 +1,0 @@
-Service Locator template with Light Inject
